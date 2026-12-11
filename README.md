@@ -38,12 +38,16 @@ export function App() {
 
 | Token | Hex | Rolle |
 |---|---|---|
-| `--sonn-navy` | `#233446` | Grundton, Header, Fliesstext auf Cream |
+| `--sonn-cream` | `#FDF9F6` | **Grundton**, Seitenhintergrund |
+| `--sonn-navy` | `#233446` | Fliesstext, Header und dunkle Flächen (nicht der Grundton) |
 | `--sonn-logo-gold` | `#EFBB50` | Akzent auf dunklem Grund, Logo |
 | `--sonn-heading-gold` | `#C8962E` | Linien, Eyebrows, Tags, Buttons auf hellem Grund |
-| `--sonn-cream` | `#FDF9F6` | Seitenhintergrund |
 | `--sonn-gold-deep` | `#A97C22` | Links, Auszeichnungstext auf hellem Grund |
 | `--sonn-stone` | `#6B6459` | Sekundärtext |
+
+**Grundton:** Cream ist der Grundton der Marke (Stand 10.12.2026), Dunkelblau ist es nicht.
+Navy trägt Text und dunkle Flächen, das Sonnengelb `#F9B119` (siehe `src/tokens-official.css`)
+ist in der Fotobox-App der Akzent für Knöpfe und aktive Elemente. Die Tokenwerte bleiben unverändert.
 
 **Kontrast:** Heading-Gold und Logo-Gold sind auf Cream nicht für Fliesstext
 geeignet. Lese-Überschriften und Fliesstext bleiben in Navy; für kleine
