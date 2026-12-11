@@ -40,10 +40,10 @@ export interface Sammlung {
 }
 
 export const ROLES: Record<string, string> = {
-  "sonn-navy": "Grundton, Header, Fliesstext auf Cream",
+  "sonn-navy": "Fliesstext, Header und dunkle Flächen (nicht der Grundton)",
   "sonn-logo-gold": "Akzent auf dunklem Grund, Logo",
   "sonn-heading-gold": "Linien, Eyebrows, Tags, Buttons auf hellem Grund",
-  "sonn-cream": "Seitenhintergrund",
+  "sonn-cream": "Grundton der Marke, Seitenhintergrund",
   "sonn-navy-tint": "Heller Navy-Ton für ruhige Flächen",
   "sonn-navy-deep": "Dunklerer Navy-Ton",
   "sonn-stone": "Sekundärtext",
@@ -68,8 +68,8 @@ export const COLOR_GROUPS: { id: string; title: string; lead: string; names: str
   {
     id: "grundfarben",
     title: "Grundfarben",
-    lead: "Die verbindliche Palette. Alles andere leitet sich davon ab.",
-    names: ["sonn-navy", "sonn-logo-gold", "sonn-heading-gold", "sonn-cream"],
+    lead: "Die verbindliche Palette. Cream ist der Grundton, alles andere leitet sich davon ab.",
+    names: ["sonn-cream", "sonn-navy", "sonn-logo-gold", "sonn-heading-gold"],
   },
   {
     id: "stuetzfarben",
